@@ -1,5 +1,7 @@
 import logging
 
+logging.basicConfig(level=logging.DEBUG)
+
 from dotenv import load_dotenv
 from livekit.agents import (
     Agent,

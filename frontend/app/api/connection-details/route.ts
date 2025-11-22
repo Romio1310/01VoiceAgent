@@ -72,6 +72,7 @@ function createParticipantToken(
     ...userInfo,
     ttl: '15m',
   });
+  at.metadata = JSON.stringify({ agent: true });
   const grant: VideoGrant = {
     room: roomName,
     roomJoin: true,
